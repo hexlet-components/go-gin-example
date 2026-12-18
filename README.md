@@ -1,6 +1,20 @@
-# Go Gin Example
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=go-gin-example">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
+# REST API на Go с Gin и SQLite
 
 [![CI](https://github.com/hexlet-components/go-gin-example/actions/workflows/ci.yml/badge.svg)](https://github.com/hexlet-components/go-gin-example/actions/workflows/ci.yml)
+[![Check](https://github.com/hexlet-components/go-gin-example/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/go-gin-example/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=go-gin-example), образовательного проекта.
 
 ## Зачем это нужно
 
@@ -24,9 +38,3 @@ make help        # show all targets
 ```
 
 База данных SQLite, файл создаётся миграциями рядом с проектом, ставить ничего не нужно. Код доступа к базе генерируется из _db/queries_ командой `make db-generate`: `sqlc` объявлен в `go.mod` директивой `tool` и зовётся через `go tool`, отдельная установка ему не нужна.
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=go-gin-example)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=go-gin-example).
